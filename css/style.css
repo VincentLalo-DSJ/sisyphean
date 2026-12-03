@@ -2079,7 +2079,7 @@ footer p span {
     }
 
     .seccionRutas article .info #leon {
-        width: 1px;
+        width: 500pxpx;
     }
 
 
@@ -2479,6 +2479,15 @@ footer p span {
 
     header nav #menu {
         font-size: 42px;
+    }
+    header nav #navegation.active {
+        top: 70px;
+        width: 250px;
+        right: 0;
+    }
+
+    header nav #navegation.active a{
+        font-size: 20px;
     }
 
 
