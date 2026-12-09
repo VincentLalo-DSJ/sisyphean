@@ -8,6 +8,10 @@ html {
     scroll-behavior: smooth;
 }
 
+
+
+/* HEADER */
+
 header {
     display: flex;
 
@@ -216,6 +220,9 @@ header #bottons #botton2:hover {
     transform: translateY(-2px);
 }
 
+
+/* SECCION SOBRE NOSOTROS */
+
 #seccionSobrenosotros {
     display: flex;
     height: fit-content;
@@ -263,6 +270,8 @@ header #bottons #botton2:hover {
     font-weight: 900;
     line-height: normal;
 }
+
+/* SECCION INFORMACION DEL EVENTO */
 
 #seccionInfo {
     display: flex;
@@ -366,6 +375,8 @@ header #bottons #botton2:hover {
 
 
 }
+
+/* SECCION CATEGORIAS DEL EVENTO */
 
 #seccionCategorias {
     display: flex;
@@ -480,8 +491,6 @@ header #bottons #botton2:hover {
     font-style: normal;
     font-weight: 400;
     line-height: normal;
-
-
 }
 
 #seccionCategorias h2 {
@@ -496,6 +505,7 @@ header #bottons #botton2:hover {
 }
 
 
+/* SECCION ZONAS */
 
 .seccionZonas {
     display: flex;
@@ -653,23 +663,18 @@ header #bottons #botton2:hover {
 }
 
 
+/* MODAL DE LAS RUTAS */
+
 .seccionRutas {
 
     padding: 40px;
     margin: auto;
-
     width: 95%;
-
-
     box-sizing: border-box;
-
     background: url(../img/tarrazurutamain.png);
-
     background-repeat: no-repeat;
     background-size: cover;
     background-position: center;
-
-  
 }
 
 .seccionRutas[open] {
@@ -798,6 +803,8 @@ header #bottons #botton2:hover {
     text-align: center;
 }
 
+
+/* SECCION EXPERENCIA  */
 
 .seccionExperencia {
 
@@ -1164,7 +1171,7 @@ header #bottons #botton2:hover {
 }
 
 
-
+/* SECCION PATROCINADORES */
 
 
 #seccionPratrocinadores {
@@ -1220,6 +1227,7 @@ header #bottons #botton2:hover {
     align-self: stretch;
 
 }
+/* SECCION UNIFORME */
 
 #seccionUniforme {
     display: flex;
@@ -1344,6 +1352,8 @@ header #bottons #botton2:hover {
     top: 800px;
 }
 
+
+/* SECCION FANZONE */
 
 #seccionFanzone {
     display: flex;
@@ -1541,7 +1551,7 @@ header #bottons #botton2:hover {
 
 
 
-
+/* SECCION GALERIA */
 
 #seccionGaleria {
 
@@ -1669,6 +1679,8 @@ header #bottons #botton2:hover {
     object-fit: cover;
 }
 
+
+/* SECCION FORMULARIO */
 
 
 #seccionFormulario {
@@ -1883,7 +1895,7 @@ header #bottons #botton2:hover {
 }
 
 
-
+/* FOOTER */
 
 footer {
     box-sizing: border-box;
@@ -2023,6 +2035,9 @@ footer p span {
     color: #B7A17C;
 }
 
+
+
+/* MEDIA PARA TABLET */
 
 @media (max-width: 768px) {
     header {
@@ -2451,6 +2466,9 @@ footer p span {
 
 
 }
+
+
+/* MEDIA DE TELEFONO  */
 
 @media (max-width: 690px) {
 

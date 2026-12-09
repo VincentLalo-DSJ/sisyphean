@@ -1,71 +1,61 @@
 
+//MENU HAMBURGUESA
+
 let navbar = document.querySelector('#navegation');
-
 document.querySelector('#menu').onclick = () => {
-
     navbar.classList.toggle('active');
-
 }
 
+//CARRUSEL PARA ZONAS
+
 let dota = document.querySelector('#zonaPrincipal3');
-
 document.querySelector('#imgdota').onclick = () => {
-
     dota.classList.toggle('active');
     leon.classList.remove('active');
     tarrazu.classList.remove('active');
-
 }
 
 let leon = document.querySelector('#zonaPrincipal2');
 document.querySelector('#imgtarrazu').onclick = () => {
-
     leon.classList.toggle('active');
     dota.classList.remove('active');
     tarrazu.classList.remove('active');
 }
 
-
-
 let tarrazu = document.querySelector('#zonaPrincipal1');
 document.querySelector('#imgleon').onclick = () => {
-
     tarrazu.classList.toggle('active');
     leon.classList.remove('active');
     dota.classList.remove('active');
-
 }
 
+
+//CARRUSEL PARA FANZONE
 
 let zona1 = document.querySelector('#fanzone1');
 document.querySelector('#fanzone1').onclick = () => {
-
     zona1.classList.add('active');
     zona2.classList.remove('active');
     zona3.classList.remove('active');
-
 }
+
 let zona2 = document.querySelector('#fanzone2');
 document.querySelector('#fanzone2').onclick = () => {
-
     zona2.classList.toggle('active');
     zona1.classList.remove('active');
     zona3.classList.remove('active');
-
 }
 
 let zona3 = document.querySelector('#fanzone3');
 document.querySelector('#fanzone3').onclick = () => {
-
     zona3.classList.toggle('active');
     zona1.classList.remove('active');
     zona2.classList.remove('active');
-
 }
 
 
 
-
+//CARRUSEL PARA EXPERENCIAS
 
 const texto = document.querySelectorAll('#textosp p');
 const titulos = document.querySelectorAll('#titulos h3');
@@ -99,6 +89,8 @@ btnIzquierda.addEventListener('click', () => {
     actualizarCarrusel(indiceActual - 1);
 });
 
+
+//ACTIVACION DE MODALES RUTAS
 
 const modal1 = document.getElementById('seccionRutas1');
 const btnAbrir1 = document.getElementById('btnAbrirModal1');
@@ -136,6 +128,8 @@ btnCerrar3.addEventListener('click', function () {
     modal3.close();
 });
 
+
+//MODAL PARA FORMULARIO
 
 const inscribirce = document.getElementById('gracias');
 const btnAbrirdialog = document.getElementById('btnInscribirse');
