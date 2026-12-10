@@ -2047,20 +2047,7 @@ footer p span {
     }
 
     header h1 {
-
-        align-self: center;
-        color: rgba(232, 220, 196, 0.20);
-        text-align: center;
-        -webkit-text-stroke-width: 3px;
-        -webkit-text-stroke-color: rgba(232, 220, 196, 0.80);
-        font-family: "Bebas Neue";
         font-size: 200px;
-        font-style: normal;
-        font-weight: 400;
-        line-height: normal;
-        display: flex;
-
-
     }
 
 
